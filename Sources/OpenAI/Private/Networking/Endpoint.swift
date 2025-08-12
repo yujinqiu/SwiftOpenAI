@@ -29,7 +29,6 @@ protocol Endpoint {
 // MARK: Endpoint+Requests
 
 extension Endpoint {
-
   func request(
     apiKey: Authorization,
     openAIEnvironment: OpenAIEnvironment,

@@ -11,7 +11,6 @@ import Foundation
 
 /// [Create a model response](https://platform.openai.com/docs/api-reference/responses/create)
 public struct ModelResponseParameter: Codable {
-
   /// Initialize a new ModelResponseParameter
   public init(
     input: InputType,
@@ -173,5 +172,4 @@ public struct ModelResponseParameter: Codable {
     case truncation
     case user
   }
-
 }
